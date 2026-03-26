@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Usuarios</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+    <h2>Lista de Usuarios</h2>
+
+
+    <input type="text" id="txtBusqueda" placeholder="Buscar usuario">
+    <button id="btnBuscar">Buscar</button>
+    
+    <button onclick="cargarUsuarios()"> Cargar Usuarios</button>
+    <br><br>
+    <table id="tablaUsuarios" border="1">
+        <thead>
+        
+            <tr>
+                <th>ID</th>
+                <th>Usuario</th>
+                <th>Bloqueado</th>
+                <th>Apellido</th>
+                <th>Nombre</th>
+                <th>Accion</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <!-- Aquí se cargarán los usuarios -->
+        </tbody>
+
+    </table>
+
+    <script src="js/lista.js"></script>
+
+
+
+</body>
+</html>
